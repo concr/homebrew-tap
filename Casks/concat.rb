@@ -1,10 +1,10 @@
 cask "concat" do
-  version "0.2.9"
-  sha256 "7fdeb727155043dfb35018ff49819230426f0ea65375ea4062c41ec59682ed0e"
+  version "0.2.13"
+  sha256 "0d978c8aa408921a009b8e1cb3f96387596806d64428e3e623ae8342b5e2b6f8"
 
   url "https://github.com/jub0t/Concat/releases/download/v#{version}/Concat-#{version}-macos-arm64.dmg"
   name "Concat"
-  desc "The truly free, open-source, local-first, cross-platform CapCut replacement"
+  desc "Truly free, open-source, local-first, cross-platform CapCut replacement"
   homepage "https://github.com/jub0t/Concat"
 
   livecheck do
@@ -18,6 +18,8 @@ cask "concat" do
   # depends_on macos: :ventura # runs from 12.0 monterey but 13.0 ventura is the lowest we can use
 
   # conflicts_with cask: ""
+
+  depends_on macos: :monterey
 
   app "Concat.app"
 
