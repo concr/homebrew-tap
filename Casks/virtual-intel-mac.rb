@@ -1,6 +1,6 @@
 cask "virtual-intel-mac" do
-  version "2.1"
-  sha256 "7040de9f71e0cf020389f900dbacee25c9324f82bc608520f2803b856acdd125"
+  version "2.2.1"
+  sha256 "3cc368c65d4b00b80217167764525fea1846595b8058cb56634a043428cece88"
 
   url "https://github.com/nfzerox/VirtualIntelMacOnAppleSilicon/releases/download/#{version}/VirtualIntelMac.#{version}.zip"
   name "Virtual Intel Mac"
