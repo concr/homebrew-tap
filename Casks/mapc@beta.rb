@@ -1,6 +1,6 @@
 cask "mapc@beta" do
-  version "1.1.33"
-  sha256 "d2129be333392566b5e7a5b417f9f9788c31b25958c53919f58001f99b551f23"
+  version "1.1.39"
+  sha256 "18d333f45285471a78b36792a80e67ec3a1363f9c75f0c5bc084cc70ec692fee"
 
   url "https://github.com/abduzeedo/mapc-site/releases/download/v#{version}/MaPC.dmg"
   name "MaPC"
