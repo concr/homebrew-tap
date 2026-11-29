@@ -1,6 +1,6 @@
 cask "nx2apple" do
-  version "1.5.0"
-  sha256 "8d356cdb0b724a155968126203f45022f869aaf55d4a0dd3f96c91be06e00f01"
+  version "1.5.2"
+  sha256 "7e66f446a159bd3dda4ab7350aca7906efccf9af771055e4490fbc2cdbc54c80"
 
   url "https://github.com/LNPANDY/NX2Apple/releases/download/v#{version}/NS-Port-Builder-macOS-arm64.zip"
   name "NX2Apple"
