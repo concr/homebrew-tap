@@ -1,6 +1,6 @@
 cask "xld-preservation" do
-  version "20250302"
-  sha256 "0032a5470ea4e32a11a35b8077ebf4986102891f8eb82743094f2c6621ad8aeb"
+  version "20261212"
+  sha256 "01bc30e6716821d49a6d04a6e82860f9150e46345d57232e4f117126dd2751e7"
 
   url "https://downloads.sourceforge.net/xld/xld-#{version}.dmg"
   name "X Lossless Decoder"
@@ -14,11 +14,11 @@ cask "xld-preservation" do
   end
 
   auto_updates true
-
-  depends_on arch: [:arm64, :intel]
   # depends_on macos: :ventura # runs from 10.4 lion but 13.0 ventura is the lowest we can use
 
   conflicts_with cask: "xld"
+  depends_on arch: [:arm64, :intel]
+  depends_on :macos
 
   app "XLD.app"
   bundle_id = "jp.tmkk.XLD"
