@@ -2,7 +2,7 @@ cask "kaset" do
   version "0.14.2"
   sha256 "535e95f2ef3b9a8100753af94fce6acbf6f8791e3eadcae8530440a1e34232fd"
 
-  url "https://github.com/sozercan/kaset/releases/download/v0.14.2/kaset-v#{version}.dmg"
+  url "https://github.com/sozercan/kaset/releases/download/v#{version}/kaset-v#{version}.dmg"
   name "Kaset"
   desc "Missing YouTube and YouTube Music app"
   homepage "https://sozercan.github.io/kaset/"
