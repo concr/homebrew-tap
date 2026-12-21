@@ -1,6 +1,6 @@
 cask "katalog" do
-  version "1.1.2,753"
-  sha256 "0c2a6206c39cd6a46b6c4662eb9a34cc3fa7449d055eb6ad88d0d05035277dde"
+  version "1.4.14,810"
+  sha256 "3557de28ac6665d926cddc18fb2845f756f2339a7f31e4b1ff13586087dca2e3"
 
   url "https://musickatalog.com/download/Katalog-#{version.csv.second}.dmg"
   name "Katalog"
@@ -16,7 +16,6 @@ cask "katalog" do
   end
 
   auto_updates true
-
   depends_on arch: [:arm64, :intel]
   depends_on macos: :sonoma
 
