@@ -16,6 +16,7 @@ cask "katalog" do
   end
 
   auto_updates true
+
   depends_on arch: [:arm64, :intel]
   depends_on macos: :sonoma
 
