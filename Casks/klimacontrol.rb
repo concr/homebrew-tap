@@ -16,11 +16,9 @@ cask "klimacontrol" do
 
   depends_on arch: [:arm64, :intel]
   depends_on macos: :sequoia
-
   # conflicts_with cask: ""
 
   app "Klimacontrol.app"
-
   bundle_id = "de.mlafx.klimacontrol"
 
   zap trash: [

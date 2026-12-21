@@ -16,12 +16,10 @@ cask "xact-preservation" do
   auto_updates true
 
   depends_on arch: [:arm64, :intel]
-  # depends_on macos: :ventura # xact from 10.13 mojave but 13.0 ventura is the lowest we can use
-
+  depends_on macos: :monterey
   conflicts_with cask: "xact"
 
   app "xACT#{version}/xACT.app"
-
   bundle_id = "org.scottcbrown.xact"
 
   zap trash: [

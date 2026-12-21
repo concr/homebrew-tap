@@ -16,11 +16,9 @@ cask "crystalrcm" do
 
   depends_on arch: [:arm64, :intel]
   depends_on macos: :monterey
-
   # conflicts_with cask: ""
 
   app "CrystalRCM.app"
-
   bundle_id = "cafe.moya.CrystalRCM"
 
   postflight_steps do

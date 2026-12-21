@@ -16,11 +16,9 @@ cask "concat" do
 
   depends_on arch: [:arm64]
   depends_on macos: :monterey
-
   # conflicts_with cask: ""
 
   app "Concat.app"
-
   bundle_id = "com.concat.editor"
 
   postflight_steps do

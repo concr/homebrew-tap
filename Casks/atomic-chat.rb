@@ -16,11 +16,9 @@ cask "atomic-chat" do
 
   depends_on arch: [:arm64, :intel]
   depends_on macos: :ventura
-
   # conflicts_with cask: ""
 
   app "Atomic Chat.app"
-
   bundle_id = "chat.atomic.app"
 
   zap trash: [

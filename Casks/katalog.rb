@@ -18,11 +18,9 @@ cask "katalog" do
   auto_updates true
   depends_on arch: [:arm64, :intel]
   depends_on macos: :sonoma
-
   # conflicts_with cask: ""
 
   app "Katalog.app"
-
   bundle_id = "com.musickatalog.katalog"
 
   zap trash: [

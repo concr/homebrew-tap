@@ -16,11 +16,9 @@ cask "mapc@beta" do
 
   depends_on arch: [:arm64, :intel]
   depends_on macos: :sequoia
-
   # conflicts_with cask: ""
 
   app "MaPC.app"
-
   bundle_id = "games.mapc.app"
 
   zap trash: [

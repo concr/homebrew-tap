@@ -15,12 +15,10 @@ cask "notational-velocity" do
   # auto_updates true
 
   depends_on arch: [:arm64, :intel]
-  # depends_on macos: :ventura # runs from 11.5 big sur but 13.0 ventura is the lowest we can use
-
+  depends_on macos: :monterey
   # conflicts_with cask: ""
 
   app "Notational Velocity.app"
-
   bundle_id = "net.notational.velocity"
 
   zap trash: [

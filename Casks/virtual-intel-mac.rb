@@ -16,11 +16,9 @@ cask "virtual-intel-mac" do
 
   depends_on arch: [:arm64, :intel]
   depends_on macos: :sequoia
-
   # conflicts_with: cask: ""
 
   app "Virtual Intel Mac/Virtual Intel Mac.app"
-
   bundle_id = "com.mac.virtualintelmac"
 
   postflight_steps do

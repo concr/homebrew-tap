@@ -16,11 +16,9 @@ cask "kaset" do
 
   depends_on arch: [:arm64, :intel]
   depends_on macos: :sequoia
-
   # conflicts_with cask: ""
 
   app "Kaset.app"
-
   bundle_id = "com.sertacozercan.Kaset"
 
   postflight_steps do
