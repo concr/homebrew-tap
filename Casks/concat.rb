@@ -1,6 +1,6 @@
 cask "concat" do
-  version "0.2.13"
-  sha256 "0d978c8aa408921a009b8e1cb3f96387596806d64428e3e623ae8342b5e2b6f8"
+  version "0.2.14"
+  sha256 "528de446a27c7933ab1109072c708a9cbcb66bcc93cc6f6a518e2e049ae84948"
 
   url "https://github.com/jub0t/Concat/releases/download/v#{version}/Concat-#{version}-macos-arm64.dmg"
   name "Concat"
