@@ -1,6 +1,6 @@
 cask "ultimate-lemmings@slim" do
-  version "2.4.2,build106"
-  sha256 "0f40f16931f4f4e041554887e96e2bdef2c53f434977725ec2def3da24241fa7"
+  version "3.4,build128"
+  sha256 "a2d8e19b870a1bacc38ed602d2bae7bfb7020a2bd5e92c5d77c061deb1193fd8"
 
   url "https://github.com/ErikVeland/Lemmings/releases/download/v#{version.csv.first}/UltimateLemmings-#{version.csv.first}-#{version.csv.second}-slim.zip"
   name "Ultimate Lemmings (slim)"
@@ -20,12 +20,13 @@ cask "ultimate-lemmings@slim" do
     end
   end
 
-  # auto_updates true
-
-  depends_on arch: [:arm64, :intel]
   # depends_on macos: :ventura # runs from 12.3 monterey but 13.0 ventura is the lowest we can use
 
   conflicts_with cask: "ultimate-lemmings"
+  # auto_updates true
+
+  depends_on arch: [:arm64, :intel]
+  depends_on macos: :monterey
 
   app "Ultimate Lemmings.app"
 
